@@ -1,0 +1,14 @@
+.git
+.gitignore
+.vercel
+.vercelignore
+.dockerignore
+Dockerfile
+Dockerfile.*
+Doc Website
+_backup-sebelum-redesain
+uploads
+*.log
+*.bak
+.env
+.env.*
